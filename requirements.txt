@@ -1,0 +1,17 @@
+typer
+gspread
+google-auth-oauthlib
+pytesseract
+sqlalchemy
+ruff
+pytest
+gdown
+google-api-python-client
+python-dotenv
+python-dateutil
+langdetect
+PyMuPDF
+pdf2image
+PyYAML
+oauth2client
+Flask
